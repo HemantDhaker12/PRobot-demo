@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Grind | Coffee Shop</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fdfbf7;
+            color: #332211;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #2c1d11;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: #f4e8c1;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a {
+            color: #f4e8c1;
+            text-decoration: none;
+            margin-left: 2rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover, nav a.active {
+            color: #d4a373;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=1600&auto=format&fit=crop') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #d4a373;
+            color: #2c1d11;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #e6b88a;
+            transform: translateY(-2px);
+        }
+
+        /* Features Section */
+        .about-preview {
+            padding: 5rem 10%;
+            text-align: center;
+            background-color: #f4e8c1;
+        }
+
+        .about-preview h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #2c1d11;
+        }
+
+        .about-preview p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        /* Menu Preview Section */
+        .menu-preview {
+            padding: 5rem 10%;
+        }
+
+        .menu-preview h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2c1d11;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .menu-item {
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            padding-bottom: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-item h3 {
+            margin: 1rem 0 0.5rem 0;
+            color: #2c1d11;
+        }
+
+        .menu-item .price {
+            color: #a06030;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c1d11;
+            color: #f4e8c1;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            header { flex-direction: column; gap: 1rem; }
+            nav a { margin: 0 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">☕ THE DAILY GRIND</a>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Freshly Brewed Daily</h1>
+        <p>Start your morning with our locally roasted beans, crafted with passion by expert baristas.</p>
+        <a href="#" class="btn">Explore Our Menu</a>
+    </section>
+
+    <section class="about-preview">
+        <h2>Our Philosophy</h2>
+        <p>We believe that coffee is more than just a morning routine—it's an experience. That's why we source our beans ethically from sustainable farms around the globe and roast them in-house every single week to ensure the perfect cup every time.</p>
+    </section>
+
+    <section class="menu-preview">
+        <h2>Favorites This Week</h2>
+        <div class="menu-grid">
+            
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop" alt="Cafe Latte">
+                <h3>Cafe Latte</h3>
+                <p class="price">$4.50</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600&auto=format&fit=crop" alt="Pour Over Coffee">
+                <h3>Craft Pour Over</h3>
+                <p class="price">$5.00</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?q=80&w=600&auto=format&fit=crop" alt="Iced Matcha Latte">
+                <h3>Iced Matcha Latte</h3>
+                <p class="price">$4.75</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600&auto=format&fit=crop" alt="Croissant">
+                <h3>Butter Croissant</h3>
+                <p class="price">$3.75</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Daily Grind Coffee Co. All rights reserved.</p>
+        <p style="margin-top: 0.5rem; color: #a68a70;">123 Brew Lane, Espresso City | Open Daily: 6 AM - 8 PM</p>
+    </footer>
+
+</body>
+</html>
